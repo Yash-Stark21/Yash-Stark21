@@ -1,12 +1,14 @@
 # Hi, I'm Yashas 👋
 
-## Python & AI Developer
+**Backend & AI Developer**
 
-I build **source-grounded AI applications and reliable backend systems** with **Python, LangChain, and FastAPI**. My recent work focuses on retrieval-augmented generation, explainable outputs, deterministic evidence, vector search, local LLMs, and API-first product design.
+I build reliable backend systems and source-grounded AI applications using **Python (FastAPI, LangChain)** and **Java (Spring Boot, Spring Security)**. My work focuses on secure REST APIs, relational data modeling, retrieval-augmented generation, deterministic evidence, and automated testing.
 
+I like systems that can show their work: citations, exact source provenance, coverage reporting, and tests that make behavior easy to trust.
 I like systems that can show their work: citations, exact source provenance, coverage reporting, and tests that make behavior easy to trust.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
